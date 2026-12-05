@@ -33,3 +33,13 @@ print(bool(None))
 print(bool("false"))
 print(bool(-1))
 print(bool([0]))
+
+age = 20
+has_id = True
+
+if age >= 18:
+    if has_id:
+        print("Enter the exam hall")
+
+if age >= 18 and has_id:
+    print("Enter the exam hall")

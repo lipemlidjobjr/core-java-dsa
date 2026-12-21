@@ -26,7 +26,7 @@ public class StudyReport {
         int remainingMinutes = studyMinutes % 60;
         boolean metTarget = studyMinutes >= TARGET_MINUTES;
 
-        System.out.println("\n--- SWE Student Report ---");
+        System.out.println("\n--- SWE Study Report ---");
         System.out.println("Name: " + studentName);
         System.out.println("Study time: " + hours + "h " + remainingMinutes + "m");
         System.out.printf("Hours in decimal: %.2f%n", decimalHours);

@@ -10,8 +10,8 @@ public class StudySessionCheck {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
 
-        final int TARGET_MINUTES = 120;
-        final int REQUIRED_EXERCISES = 2;
+        final int TARGET_MINUTES = 60;
+        final int REQUIRED_EXERCISES = 3;
 
         System.out.print("Study minutes: ");
         int studyMinutes = input.nextInt();
